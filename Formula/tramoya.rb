@@ -1,29 +1,29 @@
-# Generada por ops/cicd/canales.mjs (tramoya-dev/tramoya) al publicar la versión 0.4.0: no editar a mano.
+# Generada por ops/cicd/canales.mjs (tramoya-dev/tramoya) al publicar la versión 0.4.2: no editar a mano.
 class Tramoya < Formula
   desc "Local web UI to orchestrate Claude Code sessions"
   homepage "https://tramoya.dev"
-  version "0.4.0"
+  version "0.4.2"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.4.0/tramoya-0.4.0-osx-arm64.tar.gz"
-      sha256 "7c0a3d7e2b5151958f550168337803bc9f0b14aa9b112b698c78a9125327467c"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.4.2/tramoya-0.4.2-osx-arm64.tar.gz"
+      sha256 "d18f361f09701fc279882be87ad22c338f40b3fc5d1fb975ffa133b4dcd46471"
     end
     on_intel do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.4.0/tramoya-0.4.0-osx-x64.tar.gz"
-      sha256 "72750de66bc1057f513dafd50f514f8d7f278b75cbc1b5760fcac4b48770e5bd"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.4.2/tramoya-0.4.2-osx-x64.tar.gz"
+      sha256 "b0a7ddfc9241d9ad0d0c1d592f877cab9022a0e397fe34909678f4e67c3bd89c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.4.0/tramoya-0.4.0-linux-arm64.tar.gz"
-      sha256 "7a9fa7dfb094ed2bf1e66b1adf775f5b65ad7c11dc1658b5a5c69630bd4d488b"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.4.2/tramoya-0.4.2-linux-arm64.tar.gz"
+      sha256 "9555881a29c97fc72f21c86966e1bd4b301078b9ee4e70d9a6f906991fc7738e"
     end
     on_intel do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.4.0/tramoya-0.4.0-linux-x64.tar.gz"
-      sha256 "37a771ddc0e32e7768832e99dd4821af771ecce8a0b682f25c4263d5de9ec920"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.4.2/tramoya-0.4.2-linux-x64.tar.gz"
+      sha256 "7e143b8c08f46b1efa8932f74c9d1492419a4c72aa19b4cae2d4ea7b59c53b3a"
     end
   end
 

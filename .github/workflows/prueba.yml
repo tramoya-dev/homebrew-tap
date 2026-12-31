@@ -1,6 +1,6 @@
 name: Prueba
 
-# Copiado por ops/cicd/canales.mjs (tramoya-dev/tramoya) en cada versión: no editar a mano aquí.
+# Copiado por ops/cicd/canales.mjs (del repositorio del código de Tramoya) en cada versión: no editar a mano aquí.
 #
 # Prueba la fórmula de este tap en macOS (Apple Silicon e Intel) y Linux: instala la versión «desde» con la fórmula que la publicó (del
 # historial de este repositorio), arranca Tramoya, actualiza a «hasta» y desinstala. Solo usa las descargas públicas de

@@ -1,29 +1,29 @@
-# Generada por ops/cicd/canales.mjs (tramoya-dev/tramoya) al publicar la versión 0.5.0: no editar a mano.
+# Generada por ops/cicd/canales.mjs (en el repositorio del código de Tramoya) al publicar la versión 0.6.0: no editar a mano.
 class Tramoya < Formula
   desc "Local web UI to orchestrate Claude Code sessions"
   homepage "https://tramoya.dev"
-  version "0.5.0"
+  version "0.6.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.5.0/tramoya-0.5.0-osx-arm64.tar.gz"
-      sha256 "a321f7b850fa6a4c886feaa80c1c56db3ddbb04f371a2743f10a1b14ab28ae96"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.6.0/tramoya-0.6.0-osx-arm64.tar.gz"
+      sha256 "6e3b134c1324fb3d2c17182544cd22fc71d352b6c60146e220fbfb18890c205d"
     end
     on_intel do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.5.0/tramoya-0.5.0-osx-x64.tar.gz"
-      sha256 "34b7ace0a4a06cb701923ebd929967181789283cccf759a39e335a8d09d0ed7f"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.6.0/tramoya-0.6.0-osx-x64.tar.gz"
+      sha256 "b872b5dfbd9be66d9b5aceecf00a94280764411f1ebb952e923cf56cec0592d3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.5.0/tramoya-0.5.0-linux-arm64.tar.gz"
-      sha256 "a65fe1007274e2165f0cb4fc604189c320fb349d87566f5add466921ef44630e"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.6.0/tramoya-0.6.0-linux-arm64.tar.gz"
+      sha256 "fcbf56819ea2c6a0af27ee6e764bf2ba52bf50777a3b9312a4434ce3fe336c67"
     end
     on_intel do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.5.0/tramoya-0.5.0-linux-x64.tar.gz"
-      sha256 "e383a06e2b804426f7c21ef1d652af29c301e272bda522a98092539b9efef224"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.6.0/tramoya-0.6.0-linux-x64.tar.gz"
+      sha256 "8fdd68db1fe9c31de2b25783ddd19410eb836780eb386db6f450c9c413d0c1e3"
     end
   end
 

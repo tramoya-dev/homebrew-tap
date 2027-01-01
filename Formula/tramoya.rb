@@ -1,29 +1,29 @@
-# Generada por ops/cicd/canales.mjs (en el repositorio del código de Tramoya) al publicar la versión 0.6.0: no editar a mano.
+# Generada por ops/cicd/canales.mjs (en el repositorio del código de Tramoya) al publicar la versión 0.7.0: no editar a mano.
 class Tramoya < Formula
   desc "Local web UI to orchestrate Claude Code sessions"
   homepage "https://tramoya.dev"
-  version "0.6.0"
+  version "0.7.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.6.0/tramoya-0.6.0-osx-arm64.tar.gz"
-      sha256 "6e3b134c1324fb3d2c17182544cd22fc71d352b6c60146e220fbfb18890c205d"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.7.0/tramoya-0.7.0-osx-arm64.tar.gz"
+      sha256 "b755d2c43d939ae4a034cfb47b37d38a8e7fa37319f2a8171208f1b0428dcffa"
     end
     on_intel do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.6.0/tramoya-0.6.0-osx-x64.tar.gz"
-      sha256 "b872b5dfbd9be66d9b5aceecf00a94280764411f1ebb952e923cf56cec0592d3"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.7.0/tramoya-0.7.0-osx-x64.tar.gz"
+      sha256 "9abf8cbe64804459fa49776089cfd4afafc237ee59b04c2688ec858fb0dc9c98"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.6.0/tramoya-0.6.0-linux-arm64.tar.gz"
-      sha256 "fcbf56819ea2c6a0af27ee6e764bf2ba52bf50777a3b9312a4434ce3fe336c67"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.7.0/tramoya-0.7.0-linux-arm64.tar.gz"
+      sha256 "89d3d0d792886c5017d6400ea77230f2d0e3b2c2b32d20336a879a3c4ce3afc7"
     end
     on_intel do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.6.0/tramoya-0.6.0-linux-x64.tar.gz"
-      sha256 "8fdd68db1fe9c31de2b25783ddd19410eb836780eb386db6f450c9c413d0c1e3"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.7.0/tramoya-0.7.0-linux-x64.tar.gz"
+      sha256 "d30936a691d075b9e44c95dba51a0e5f696d7d4903636bca3c45aa597f432f49"
     end
   end
 
@@ -31,7 +31,8 @@ class Tramoya < Formula
     libexec.install Dir["*"]
     (bin/"tramoya").write <<~SH
       #!/bin/bash
-      # Lanzador de Tramoya (Homebrew). Opciones: --port N, --no-browser, --foreground.
+      # Lanzador de Tramoya (Homebrew). Opciones: --port N, --no-browser, --foreground; con una orden
+      # (tramoya estado, tramoya --help…), la orden de terminal.
       exec "#{opt_libexec}/iniciar-tramoya.sh" "$@"
     SH
   end
@@ -51,6 +52,7 @@ class Tramoya < Formula
   def caveats
     <<~EOS
       Abre Tramoya con: tramoya   (opciones: --port N, --no-browser)
+      En la terminal: tramoya estado, tramoya sesiones… (tramoya --help)
       Los datos están fuera de Homebrew y no se tocan al actualizar ni al desinstalar:
         macOS: ~/Library/Application Support/Tramoya   ·   Linux: ~/.local/share/Tramoya
       Homebrew no activa el arranque al iniciar sesión.
@@ -62,6 +64,8 @@ class Tramoya < Formula
 
   test do
     assert_predicate libexec/"server/Tramoya", :executable?
+    assert_predicate libexec/"bin/tramoya", :executable?
     assert_equal version.to_s, (libexec/"VERSION").read.strip
+    assert_equal version.to_s, shell_output("#{bin}/tramoya --version").strip
   end
 end

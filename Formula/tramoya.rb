@@ -1,29 +1,29 @@
-# Generada por ops/cicd/canales.mjs (en el repositorio del código de Tramoya) al publicar la versión 0.7.0: no editar a mano.
+# Generada por ops/cicd/canales.mjs (en el repositorio del código de Tramoya) al publicar la versión 0.8.0: no editar a mano.
 class Tramoya < Formula
   desc "Local web UI to orchestrate Claude Code sessions"
   homepage "https://tramoya.dev"
-  version "0.7.0"
+  version "0.8.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.7.0/tramoya-0.7.0-osx-arm64.tar.gz"
-      sha256 "b755d2c43d939ae4a034cfb47b37d38a8e7fa37319f2a8171208f1b0428dcffa"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.8.0/tramoya-0.8.0-osx-arm64.tar.gz"
+      sha256 "6d304c9343b914b9cb564a634d4f92ee8b52cd82be6c92be5a071c55798ac674"
     end
     on_intel do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.7.0/tramoya-0.7.0-osx-x64.tar.gz"
-      sha256 "9abf8cbe64804459fa49776089cfd4afafc237ee59b04c2688ec858fb0dc9c98"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.8.0/tramoya-0.8.0-osx-x64.tar.gz"
+      sha256 "3be37fb5c0411a31b15020997dd84a3de0dd85014dbeb3c778eb109bcd60ee50"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.7.0/tramoya-0.7.0-linux-arm64.tar.gz"
-      sha256 "89d3d0d792886c5017d6400ea77230f2d0e3b2c2b32d20336a879a3c4ce3afc7"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.8.0/tramoya-0.8.0-linux-arm64.tar.gz"
+      sha256 "1d76aa73343f16da5b0e7aede60c5f1af55f177275e1168913a7ba6d634089ec"
     end
     on_intel do
-      url "https://github.com/tramoya-dev/releases/releases/download/v0.7.0/tramoya-0.7.0-linux-x64.tar.gz"
-      sha256 "d30936a691d075b9e44c95dba51a0e5f696d7d4903636bca3c45aa597f432f49"
+      url "https://github.com/tramoya-dev/releases/releases/download/v0.8.0/tramoya-0.8.0-linux-x64.tar.gz"
+      sha256 "130348968ed730d127389f140f6d8f502c1795b8cfced3ae2adab7bcf29b9449"
     end
   end
 
